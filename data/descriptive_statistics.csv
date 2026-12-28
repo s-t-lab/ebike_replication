@@ -1,0 +1,29 @@
+statistic,value
+trips detected,611067.0
+trips predicted as car,314385.0
+car trips removed: > 80 mph,71.0
+car trips removed: > 400 miles only,39.0
+trips longer than 24 hours,32.0
+participant-days,110483.0
+participants,1288.0
+mean daily VMT,28.95
+25th percentile daily VMT,0.0
+median daily VMT,11.9
+75th percentile daily VMT,34.6
+participant-validated trips predicted as car,10221.0
+"of which corrected to bike, e-bike or bikeshare",263.0
+participant-labeled e-bike trips,1695.0
+share of labeled e-bike trips predicted as INVALID,0.365
+share of labeled e-bike trips predicted as BICYCLING,0.357
+share of labeled e-bike trips predicted as WALKING,0.12
+share of labeled e-bike trips predicted as CAR,0.107
+share of labeled e-bike trips predicted as UNKNOWN,0.029
+share of labeled e-bike trips predicted as BUS,0.021
+"share of unknown/invalid miles assigned to bike, 12 mph cutoff",0.091
+"share of unknown/invalid miles assigned to car, 12 mph cutoff",0.389
+"share of unknown/invalid miles assigned to error, 12 mph cutoff",0.509
+"share of unknown/invalid miles assigned to walk, 12 mph cutoff",0.011
+"share of unknown/invalid miles assigned to bike, 20 mph cutoff",0.189
+"share of unknown/invalid miles assigned to car, 20 mph cutoff",0.291
+"share of unknown/invalid miles assigned to error, 20 mph cutoff",0.509
+"share of unknown/invalid miles assigned to walk, 20 mph cutoff",0.011
